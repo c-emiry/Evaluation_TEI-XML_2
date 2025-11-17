@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!ELEMENT corpus (file, poem, text)>
+
+<!ELEMENT file (title, responsibility, publication)>
+<!ELEMENT title (#PCDATA)>
+<!ATTLIST title 
+type CDATA #IMPLIED>
+<!ELEMENT responsibility (p)>
+<!ELEMENT p (#PCDATA)>
+<!ELEMENT publication (p)>
+
+<!ELEMENT poem (bibliography, conservation)>
+<!ELEMENT bibliography (author, language, title+, publisher, publicationPlace, date)>
+<!ELEMENT author (#PCDATA)>
+<!ELEMENT language (#PCDATA)>
+<!ELEMENT publisher (#PCDATA)>
+<!ELEMENT publicationPlace (#PCDATA)>
+<!ELEMENT date (#PCDATA)>
+<!ELEMENT conservation (country, city, repository, link)>
+<!ELEMENT country (#PCDATA)>
+<!ELEMENT city (#PCDATA)>
+<!ELEMENT repository (#PCDATA)>
+<!ELEMENT link (#PCDATA)>
+<!ATTLIST link 
+target CDATA #IMPLIED>
+
+<!ELEMENT text (head, stanza+, p?)>
+<!ELEMENT head (#PCDATA)>
+<!ELEMENT stanza (line+)>
+<!ATTLIST stanza 
+type CDATA #IMPLIED>
+<!ELEMENT line (#PCDATA)>
+
+

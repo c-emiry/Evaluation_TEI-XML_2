@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE corpus SYSTEM "Maria_Prat.dtd">
+
+<corpus>
+    <file>
+        <title>Description of Maria Prat's poem</title>
+        <responsibility>
+            <p>Encoding by Charline Emiry</p>
+        </responsibility>
+        <publication>
+            <p>Encoded on 16-11-2025 for the evaluation of the Modelling humanities data with TEI-XML course.</p>
+        </publication>
+    </file>
+    <poem>
+        <bibliography>
+            <author>Maria Prat</author>
+            <language>Breton</language>
+            <title type="poem">Gwalenn ar gwenneli</title>
+            <title type="book">Barzonegou Maria Prat</title>
+            <publisher>Copie 22</publisher>
+            <publicationPlace>Pédernec</publicationPlace>
+            <date>20th century</date>
+        </bibliography>
+        <conservation>
+            <country>France</country>
+            <city>Guingamp</city>
+            <repository>Institut de Documentation Bretonne et Européenne</repository>
+            <link target="https://bibliotheque.idbe.bzh/ViewerJS/#../data/cle_73/Barzonegou_Maria_Prat_.pdf">Scan of the book in the digitized collections</link>
+        </conservation>
+    </poem>
+    <text>
+        <head>GWALENN AR GWENNELI</head>
+        <stanza type="quatrain">
+            <line>Me'm eus gwelet eur gwenneli,</line>
+            <line>La digedon la don ri lon la,</line>
+            <line>A oa gantañ eur begad pri</line>
+            <line>O vont en siminal ma zi.</line>
+        </stanza>
+        <stanza type="tercet">
+            <line>Pelec'h, 'mon-me, 'c'h ez evel-se ?</line>
+            <line>D'ober, 'meañ, eun nez newe</line>
+            <line>E-lec'h em oa graet warlene,</line>
+        </stanza>
+        <stanza type="tercet">
+            <line>Ar lapousig oa dishual</line>
+            <line>Hag en em lakas da dañsal</line>
+            <line>A-raok diskenn 'n em siminal.</line>
+        </stanza>
+        <stanza type="tercet">
+            <line>A greiz-holl 'n eur zellet ouzin</line>
+            <line>Hag en d'astenn e droad klei din</line>
+            <line>'N eur c'houlenn eun dra diganin.</line>
+        </stanza>
+        <stanza type="tercet">
+            <line>Deuet, mar plij, da dilemel</line>
+            <line>Eur walenn lakaet du-hont pell</line>
+            <line>War ma zroad 'widoc'h, dimezell.</line>
+        </stanza>
+        <stanza type="tercet">
+            <line>Ma mignon karet Jañ-Mari</line>
+            <line>Zoudard du-hont en Aljeri</line>
+            <line>'Nevoa tapet eur gwenneli.</line>
+        </stanza>
+        <stanza type="tercet">
+            <line>Laket war e droad eur walenn</line>
+            <line>Peget warni eur berlezenn</line>
+            <line>Da digas d'he dousig Jermen.</line>
+        </stanza>
+        <stanza type="tercet">
+            <line>Ma ra ar gwenneli e nez</line>
+            <line>Me raio iwe eun dewez</line>
+            <line>Pa vo distro ma zoudard kaez.</line>
+        </stanza>
+        <stanza type="tercet">
+            <line>Neuze 'c'hallo ar gwenneli</line>
+            <line>E-lec'h distrein d' arr Aljeri</line>
+            <line>Chom ganimp hon daou en họn zi.</line>
+        </stanza>
+        <p>1 mae, 8 mae 1967</p>
+    </text>
+</corpus>
